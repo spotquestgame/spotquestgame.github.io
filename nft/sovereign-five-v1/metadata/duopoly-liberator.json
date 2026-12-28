@@ -1,0 +1,53 @@
+{
+  "name": "Duopoly Liberator",
+  "description": "Opened the gates to an independent mobile ecosystem. A SpotQuest achievement for clearing Open Mobile Citadel in a wallet-connected profile, part of The Sovereign Five. An independent SpotQuest game achievement, not issued or endorsed by Solana Foundation or Solana Mobile. This collectible is not SOL or SKR currency.",
+  "image": "https://spotquestgame.github.io/nft/sovereign-five-v1/images/duopoly-liberator.png",
+  "category": "image",
+  "attributes": [
+    {
+      "trait_type": "Game",
+      "value": "SpotQuest"
+    },
+    {
+      "trait_type": "Series",
+      "value": "The Sovereign Five"
+    },
+    {
+      "trait_type": "Boss",
+      "value": "Open Mobile Citadel"
+    },
+    {
+      "trait_type": "Boss ID",
+      "value": "boss-open-mobile-citadel"
+    },
+    {
+      "trait_type": "Achievement ID",
+      "value": "achievement-open-mobile-citadel"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Boss"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "Solana dApp Store and open mobile freedom"
+    },
+    {
+      "trait_type": "Hint Policy",
+      "value": "No hints"
+    },
+    {
+      "trait_type": "Artwork Version",
+      "value": "1"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://spotquestgame.github.io/nft/sovereign-five-v1/images/duopoly-liberator.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}

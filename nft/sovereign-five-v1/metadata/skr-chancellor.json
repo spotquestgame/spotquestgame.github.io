@@ -1,0 +1,53 @@
+{
+  "name": "SKR Chancellor",
+  "description": "Unraveled the secrets of the Seeker token treasury. A SpotQuest achievement for clearing SKR Treasury in a wallet-connected profile, part of The Sovereign Five. An independent SpotQuest game achievement, not issued or endorsed by Solana Foundation or Solana Mobile. This collectible is not SOL or SKR currency.",
+  "image": "https://spotquestgame.github.io/nft/sovereign-five-v1/images/skr-chancellor.png",
+  "category": "image",
+  "attributes": [
+    {
+      "trait_type": "Game",
+      "value": "SpotQuest"
+    },
+    {
+      "trait_type": "Series",
+      "value": "The Sovereign Five"
+    },
+    {
+      "trait_type": "Boss",
+      "value": "SKR Treasury"
+    },
+    {
+      "trait_type": "Boss ID",
+      "value": "boss-skr-treasury"
+    },
+    {
+      "trait_type": "Achievement ID",
+      "value": "achievement-skr-treasury"
+    },
+    {
+      "trait_type": "Difficulty",
+      "value": "Boss"
+    },
+    {
+      "trait_type": "Theme",
+      "value": "SKR token treasury"
+    },
+    {
+      "trait_type": "Hint Policy",
+      "value": "No hints"
+    },
+    {
+      "trait_type": "Artwork Version",
+      "value": "1"
+    }
+  ],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://spotquestgame.github.io/nft/sovereign-five-v1/images/skr-chancellor.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
